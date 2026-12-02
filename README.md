@@ -116,7 +116,7 @@ cp client/.env.example client/.env
 
 | Variable                   | Default                            | Description                   |
 | -------------------------- | ---------------------------------- | ----------------------------- |
-| `VITE_API_BASE_URL`        | `http://localhost:5000/api`        | Backend API base URL          |
+| `VITE_API_BASE_URL`        | `https://motobond.onrender.com`        | Backend API base URL          |
 | `VITE_GA_MEASUREMENT_ID`   | `G-XXXXXXXXXX`                     | Google Analytics 4 ID         |
 | `VITE_GSC_VERIFICATION`    | (placeholder)                      | Search Console verification   |
 | `VITE_SITE_URL`            | `https://motobondindustries.com`   | Canonical site URL            |
@@ -167,7 +167,7 @@ cd client && npm run build    # outputs to client/dist/
 
 All endpoints return `{ success: boolean, data: any, message: string }`.
 
-Base URL: `http://localhost:5000/api`
+Base URL: `https://motobond.onrender.com`
 
 ### Health
 
