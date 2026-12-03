@@ -24,7 +24,7 @@ export function createApp() {
   app.use(cacheHeaders);
   app.use(express.json({ limit: '1mb' }));
 
-  // Root API health check
+  // Root API health checka
   app.get('/', (req, res) => {
     res.status(200).json({
       success: true,
